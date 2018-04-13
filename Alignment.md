@@ -5,3 +5,7 @@ All quality controlled samples were aligned to the reference genome "". PE (pair
 ## Alignment of reads using CLCBio
 
 Quality controlled samples were aligned to the reference genome using CLCBio. Parameters were set to
+
+## Export of BAM files 
+
+BAM files were exported from CLCBio. BAM files were filtered using Samtools into SE reads and PE reads. The output was used for FeatureCounts. 

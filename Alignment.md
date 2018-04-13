@@ -1,0 +1,7 @@
+# Alignment of Filtered Quality Controlled Samples to Genome
+
+All quality controlled samples were aligned to the reference genome "". PE (paired-end) and SE (single-end) samples were aligned separately. 
+
+## Alignment of reads using CLCBio
+
+Quality controlled samples were aligned to the reference genome using CLCBio. Parameters were set to
